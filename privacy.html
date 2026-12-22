@@ -26,10 +26,10 @@ footer{margin-top:40px;color:#9AA3C7;font-size:14px}
 <main>
 <nav><a href="index.html">Lumen</a><a href="support.html">Support</a></nav>
 <h1>Privacy Policy</h1>
-<p class="meta">Lumen for iPhone. Effective December 19, 2026.</p>
+<p class="meta">Lumen for iPhone. Effective December 22, 2026.</p>
 
 <div class="card">
-<p><strong>In short:</strong> Lumen collects nothing. Your photos and clips go only from your iPhone to your own Lumen frame, over your own Wi-Fi. We have no servers that receive your data, and Lumen uses no analytics, advertising or tracking.</p>
+<p><strong>In short:</strong> Lumen collects nothing for itself. Your photos and clips go only from your iPhone to your own Lumen frame, over your own Wi-Fi. Lumen also checks GitHub for new frame software, without sending anything about you or your photos. The one time a photo goes anywhere else is optional: if you choose Bring to Life or Make a Living Portrait, the photo you picked is sent to WaveSpeed, the service you set up with your own account. We have no servers that receive your data, and Lumen uses no analytics, advertising or tracking.</p>
 </div>
 
 <h2>Who we are</h2>
@@ -40,7 +40,7 @@ footer{margin-top:40px;color:#9AA3C7;font-size:14px}
 <li><strong>Photos and videos you choose.</strong> You pick items with the system photo picker or the Files app, one at a time or many at once. Lumen sees only the items you pick, not your whole library. It prepares them for the frame (a photo is resized to suit the frame's screen) and sends them to your frame.</li>
 <li><strong>Local Network.</strong> Lumen finds your frame on your Wi-Fi and sends the portrait to it. iOS asks your permission the first time. Lumen does not collect anything else from your network.</li>
 <li><strong>Camera.</strong> Used only to read the pairing code shown on your frame's screen. Lumen does not take or save photos or video with the camera. You can skip scanning and type the PIN instead.</li>
-<li><strong>The photos on your frame.</strong> On the Photos tab, Lumen asks your frame for small previews (thumbnails) of the photos and videos stored on it, so you can see and delete them. The previews come straight from your frame over your Wi-Fi and are kept in memory only while the screen is open. Deleting an item removes it from the frame; the copy on your iPhone stays.</li>
+<li><strong>The photos on your frame.</strong> On the Photos tab, Lumen asks your frame for small previews (thumbnails) of the photos and videos stored on it, so you can see and delete them, and for the full photo or video when you open one, share it, or bring it to life. These come straight from your frame over your Wi-Fi and are kept only while you use them; a video you open is held in the app's cache and cleared when you leave it. Deleting an item removes it from the frame; the copy on your iPhone stays.</li>
 <li><strong>Your iPhone's name.</strong> When you link a frame, the name of your iPhone (shortened to 40 characters) is given to the frame so it can identify the phone that linked to it.</li>
 </ul>
 
@@ -49,13 +49,23 @@ footer{margin-top:40px;color:#9AA3C7;font-size:14px}
 <li><strong>Pairing data.</strong> The keys and details that link your iPhone to a frame are stored in the iOS Keychain on this iPhone only. They are not synced to iCloud. Forgetting a frame in the app removes them.</li>
 <li><strong>Temporary files.</strong> While Lumen prepares a portrait it keeps working copies in the app's cache. It clears leftovers the next time it starts.</li>
 <li><strong>Your photos and videos.</strong> Lumen does not change or delete them in your library.</li>
+<li><strong>Your WaveSpeed key.</strong> The key you paste for Bring to Life is stored in the iOS Keychain on this iPhone only, is not synced to iCloud, and is sent only to WaveSpeed. Removing it in the app removes it.</li>
+<li><strong>Your permission.</strong> Lumen remembers that you agreed to send photos to WaveSpeed; changing the service asks again.</li>
 </ul>
 
 <h2>What is sent to the frame</h2>
-<p>When you send a portrait or add photos, Lumen sends the photos, any short clips and the pairing messages to your frame, directly over your local network. When you open the Photos tab, it asks the frame for its list of items and their previews, and when you delete items it asks the frame to remove them. Lumen connects only to addresses on your own network and does not use cellular data for this. The portrait is encrypted with a key shared only between your iPhone and your frame. The frame is your own device; how it stores and shows the portrait is covered by the frame's own documentation.</p>
+<p>When you send a portrait or add photos, Lumen sends the photos, any short clips and the pairing messages to your frame, directly over your local network. When you open the Photos tab, it asks the frame for its list of items and their previews, and when you delete items it asks the frame to remove them. If you are the frame's owner, Lumen also gives the frame your iPhone's time zone, so its clock is right, and any frame settings you change. All of this goes only to addresses on your own network and does not use cellular data. The portrait is encrypted with a key shared only between your iPhone and your frame. The frame is your own device; how it stores and shows the portrait is covered by the frame's own documentation.</p>
+
+<h2>Bring to Life and Living Portrait (optional)</h2>
+<p>Lumen can turn a photo into short moving videos with WaveSpeed, an AI video service, using your own WaveSpeed account and key. <strong>Bring to Life</strong> makes one short video of a photo. <strong>Make a Living Portrait</strong> makes a few short videos of one photo (about five) that the frame plays one after another, so the person in it moves gently all day. Nothing is sent until you choose one of these on a specific photo; the first time, Lumen asks your permission and names where the photo will go, and a Living Portrait shows how many videos it makes and what they cost before you agree. Lumen then uploads that one photo, with a description of the movement, to WaveSpeed over an encrypted connection and downloads the finished videos to your iPhone, which sends them to your frame. Nothing else is sent: no other photos, and no information about your frame, your network or your device. If you set up a server of your own under Advanced instead, the photo goes only to that server.</p>
+<p>WaveSpeed keeps the uploaded photo and each finished video for about 7 days at long, random web addresses that do not require a password, so anyone given one of those addresses could open it during that time; Lumen never shares them. WaveSpeed's own terms and privacy policy govern the photo and the clip (<a href="https://wavespeed.ai/terms">wavespeed.ai/terms</a>, <a href="https://wavespeed.ai/privacy">wavespeed.ai/privacy</a>). WaveSpeed accounts are for people 18 and older.</p>
+<p>Only send photos you have the right to use, and do not send photos of other people without their permission. If a created video is wrong or offensive, use Report this video in the app or write to us.</p>
+<p>The demo frame inside the app shows a sample animation and a sample Living Portrait that are part of the app. They are made on your iPhone and nothing is sent anywhere.</p>
+<h2>Software updates for your frame</h2>
+<p>Lumen looks for new frame software on a web page we keep on GitHub, and downloads it from GitHub when you choose to install it on your frame. Lumen sends nothing about you, your frame or your photos when it does this. As with any website, GitHub receives your internet address and may log it under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. We do not receive that information.</p>
 
 <h2>What is sent to us or to anyone else</h2>
-<p>Nothing. Lumen has no account or sign-in. It does not send data to us or to any third party. It contains no analytics, crash-reporting, advertising or tracking software, and it does not track you across apps or websites. The demo frame inside the app runs entirely on your iPhone and sends nothing over the network.</p>
+<p>Nothing is sent to us. Lumen has no account or sign-in with us. The only third party that receives your photos is WaveSpeed, and only the ones you ask it to bring to life (see Bring to Life and Living Portrait). Lumen contains no analytics, crash-reporting, advertising or tracking software, and it does not track you across apps or websites. The demo frame inside the app runs entirely on your iPhone and sends nothing over the network.</p>
 
 <h2>Children</h2>
 <p>Lumen is suitable for all ages. It does not collect personal information from anyone, including children.</p>
