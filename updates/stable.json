@@ -1,25 +1,25 @@
 {
   "format": 1,
   "channel": "stable",
-  "build": 200,
-  "version": "1.1",
+  "build": 201,
+  "version": "1.2",
   "minBuild": 0,
-  "notes": "Setting up Wi-Fi is quicker: if the password is wrong, the frame says so within seconds, so you can try again right away.",
+  "notes": "Snow, rain, fireworks or a sleigh over your pictures. Guests on your Wi-Fi can send photos and messages. The frame shows its own name on your router. Repair switches in Settings, General, Advanced.",
   "payloads": [
     {
       "kind": "shell",
-      "name": "lumen-shell-200.zip",
-      "size": 553836,
-      "sha256": "e1f32858a4eb59bff4cffd202608890c24972c04a328e239f38d1456195c7670",
-      "url": "https://github.com/CamxxCore/lumen-pages/releases/download/v200/lumen-shell-200.zip",
+      "name": "lumen-shell-201.zip",
+      "size": 613842,
+      "sha256": "9cb0348bec97739e2d58a9e014f7862b5008e61d4ff9d88afe2f0d277f8ea944",
+      "url": "https://github.com/CamxxCore/lumen-pages/releases/download/v201/lumen-shell-201.zip",
       "minApkBuild": 100
     },
     {
       "kind": "apk",
-      "name": "lumen-frame-200.apk",
-      "size": 6774500,
-      "sha256": "a6cfc7557385b89eda0c37eb3cf9527468bbb462c00b717de7f3718ccc8be58a",
-      "url": "https://github.com/CamxxCore/lumen-pages/releases/download/v200/lumen-frame-200.apk",
+      "name": "lumen-frame-201.apk",
+      "size": 7258313,
+      "sha256": "97c0f7df24a872c8c4e0cb856da21ca9dfd76d20c6db8f95bcf117e0dfaacf5d",
+      "url": "https://github.com/CamxxCore/lumen-pages/releases/download/v201/lumen-frame-201.apk",
       "signer": "abb2114d2535c9ba9bcfd6a04fe96b0059cdc2b901f0348c8ba187b665ee76e5"
     }
   ]

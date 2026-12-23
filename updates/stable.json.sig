@@ -4,7 +4,7 @@
     {
       "key": "release-1",
       "alg": "ES256",
-      "sig": "kuEVvRP82E3MDaqtm/ngSt3wIyLZkczTw7nyaAw6vnQNovFIf86NfKsJioIMpGZcsvyavseViSQMScW7zJxFBg=="
+      "sig": "ErwDITEu4TJWrUu9/wGIIyO2tv23fM18bDz9/MM4XUkl0QP/\u002B7D2uBl70hYy07gvQ0buDBjmJcAlCYKzUrM2dw=="
     }
   ]
 }
