@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "channel": "android6",
+  "build": 201,
+  "version": "1.2",
+  "minBuild": 0,
+  "notes": "Lumen 1.2 for this frame: pictures fill the whole screen, and a tidier Settings.",
+  "payloads": [
+    {
+      "kind": "shell",
+      "name": "lumen-shell-android6-201.zip",
+      "size": 618412,
+      "sha256": "2eb8b4ed1d899d3bee79ee4ec042bb7a4e936707f07d3ecfdba188c2fb57855a",
+      "url": "https://github.com/CamxxCore/lumen-pages/releases/download/v201/lumen-shell-android6-201.zip",
+      "minApkBuild": 100
+    }
+  ]
+}
