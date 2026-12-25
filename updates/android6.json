@@ -1,26 +1,18 @@
 {
   "format": 1,
   "channel": "android6",
-  "build": 203,
+  "build": 204,
   "version": "1.2",
   "minBuild": 0,
   "notes": "Lumen keeps itself up to date more reliably.",
   "payloads": [
     {
       "kind": "shell",
-      "name": "lumen-shell-android6-203.zip",
+      "name": "lumen-shell-android6-204.zip",
       "size": 618412,
-      "sha256": "75e23dd24054b317cdd35f8876d812f1c6b7a7327f6621dc3663328047152d0e",
-      "url": "https://github.com/CamxxCore/lumen-pages/releases/download/v203/lumen-shell-android6-203.zip",
+      "sha256": "1e71a16d6b3e4e1b94f228fcf04685dbe179b169b0f2ddbe30043b2859eee15d",
+      "url": "https://github.com/CamxxCore/lumen-pages/releases/download/v204/lumen-shell-android6-204.zip",
       "minApkBuild": 100
-    },
-    {
-      "kind": "apk",
-      "name": "lumen-frame-android6-203.apk",
-      "size": 7401937,
-      "sha256": "6fd04fdd23ca9c9335e11deb993f07abe4729e0d3c82ce228544c7a0cfb7f63c",
-      "url": "https://github.com/CamxxCore/lumen-pages/releases/download/v203/lumen-frame-android6-203.apk",
-      "signer": "abb2114d2535c9ba9bcfd6a04fe96b0059cdc2b901f0348c8ba187b665ee76e5"
     }
   ]
 }
