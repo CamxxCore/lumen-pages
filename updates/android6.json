@@ -1,18 +1,26 @@
 {
   "format": 1,
   "channel": "android6",
-  "build": 201,
+  "build": 203,
   "version": "1.2",
   "minBuild": 0,
-  "notes": "Lumen 1.2 for this frame: pictures fill the whole screen, and a tidier Settings.",
+  "notes": "Lumen keeps itself up to date more reliably.",
   "payloads": [
     {
       "kind": "shell",
-      "name": "lumen-shell-android6-201.zip",
+      "name": "lumen-shell-android6-203.zip",
       "size": 618412,
-      "sha256": "2eb8b4ed1d899d3bee79ee4ec042bb7a4e936707f07d3ecfdba188c2fb57855a",
-      "url": "https://github.com/CamxxCore/lumen-pages/releases/download/v201/lumen-shell-android6-201.zip",
+      "sha256": "75e23dd24054b317cdd35f8876d812f1c6b7a7327f6621dc3663328047152d0e",
+      "url": "https://github.com/CamxxCore/lumen-pages/releases/download/v203/lumen-shell-android6-203.zip",
       "minApkBuild": 100
+    },
+    {
+      "kind": "apk",
+      "name": "lumen-frame-android6-203.apk",
+      "size": 7401937,
+      "sha256": "6fd04fdd23ca9c9335e11deb993f07abe4729e0d3c82ce228544c7a0cfb7f63c",
+      "url": "https://github.com/CamxxCore/lumen-pages/releases/download/v203/lumen-frame-android6-203.apk",
+      "signer": "abb2114d2535c9ba9bcfd6a04fe96b0059cdc2b901f0348c8ba187b665ee76e5"
     }
   ]
 }
