@@ -1,17 +1,17 @@
 {
   "format": 1,
   "channel": "android6",
-  "build": 204,
+  "build": 206,
   "version": "1.2",
   "minBuild": 0,
   "notes": "Lumen keeps itself up to date more reliably.",
   "payloads": [
     {
       "kind": "shell",
-      "name": "lumen-shell-android6-204.zip",
+      "name": "lumen-shell-android6-206.zip",
       "size": 618412,
-      "sha256": "1e71a16d6b3e4e1b94f228fcf04685dbe179b169b0f2ddbe30043b2859eee15d",
-      "url": "https://github.com/CamxxCore/lumen-pages/releases/download/v204/lumen-shell-android6-204.zip",
+      "sha256": "bf0fd72d02ab6a52c41539c584c6ce8256610dc120a58303313da80ae99e3d31",
+      "url": "https://github.com/CamxxCore/lumen-pages/releases/download/v206/lumen-shell-android6-206.zip",
       "minApkBuild": 100
     }
   ]
